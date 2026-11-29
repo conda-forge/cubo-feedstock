@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: cubo
-  version: "2026.10.1"
+  version: "2026.11.0"
   python_min: "3.11"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: abc5598dad76f3b3a62df51ffa2dcebd6c324e9349e4fb4e71546bb5fae40974
+  sha256: 1fcfa949baeaa243d67ff7fa962ad356359b89ed3f7732d912013b6514aa23e0
 
 build:
   number: 0
